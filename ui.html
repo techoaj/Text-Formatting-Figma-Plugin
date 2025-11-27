@@ -103,9 +103,10 @@
     .footer {
       display: flex;
       justify-content: space-between;
+      gap: 12px;
       font-size: 11px;
       color: var(--figma-color-text-secondary);
-      margin-top: 4px;
+      align-items: center;
     }
 
     .count {
@@ -117,6 +118,49 @@
       margin: 0;
       font-size: 11px;
       color: var(--figma-color-text-secondary);
+    }
+
+    .credit {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--figma-color-text-secondary);
+    }
+
+    .icon-link {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid var(--md-outline);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: inherit;
+      transition: border 0.1s ease;
+    }
+
+    .icon-link:hover {
+      border-color: var(--md-primary);
+    }
+
+    .icon-link svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+
+    .selection {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+      font-size: 11px;
+      color: var(--figma-color-text-secondary);
+      padding: 8px 10px;
+      border: 1px solid var(--md-outline);
+      border-radius: 8px;
     }
   </style>
 </head>
@@ -146,9 +190,31 @@
       </div>
       <button id="apply-btn">Apply color to matching text</button>
       <p class="status" id="status">Waiting for selection…</p>
-      <div class="footer">
+      <div class="selection">
         <span>Text layers selected</span>
         <span class="count" id="count">0</span>
+      </div>
+    </div>
+
+    <div class="surface">
+      <div class="footer">
+        <div class="credit">
+          <span>Made by Ajay Soni</span>
+          <a class="icon-link" href="https://instagram.com/techo_aj" target="_blank" rel="noopener noreferrer"
+            title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm6.25-3.75a1 1 0 1 1-1 1 1 1 0 0 1 1-1z" />
+            </svg>
+          </a>
+          <a class="icon-link" href="https://linkedin.com/in/uxajaysoni" target="_blank" rel="noopener noreferrer"
+            title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M6.5 9H3v12h3.5zm-1.75-6a2.25 2.25 0 1 0 2.25 2.25A2.24 2.24 0 0 0 4.75 3zM21 21h-3.5v-6.5c0-1.55-.03-3.54-2.16-3.54-2.16 0-2.49 1.68-2.49 3.42V21H9.35V9H12.7v1.64h.05A3.67 3.67 0 0 1 16 9.22c3.23 0 3.83 2.13 3.83 4.9z" />
+            </svg>
+          </a>
+        </div>
       </div>
     </div>
   </div>

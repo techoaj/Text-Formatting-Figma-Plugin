@@ -1,7 +1,7 @@
 figma.showUI(__html__, {
   themeColors: true,
   width: 360,
-  height: 320
+  height: 420
 });
 
 const STYLE_MATCHERS = {
