@@ -1,0 +1,21 @@
+{
+  "name": "Styled Text Painter",
+  "id": "121212121212121212",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma",
+    "figjam"
+  ],
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "readwrite",
+  "networkAccess": {
+    "allowedDomains": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ]
+  }
+}
+
